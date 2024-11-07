@@ -5,4 +5,4 @@ Welcome to the Beebo.Mods.ExampleMod wiki!
 > 
 > You've been warned!
 
-- [[Creating_A_Mod]]: Guide to using this repository template to create a basic mod.
+- [[Creating A Mod]]: Guide to using this repository template to create a basic mod.
