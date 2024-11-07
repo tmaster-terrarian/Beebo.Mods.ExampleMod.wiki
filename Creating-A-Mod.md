@@ -9,4 +9,8 @@ Create a repository on GitHub using this one as a template, or, if you don't lik
 
 Once that's done, open the project folder in your code editor.
 
+# Using the ExampleMod code
 Most of the setup strongly resembles the Rain World Modding guide to making BepInPlugin code mods, which can be found [here](https://rainworldmodding.miraheze.org/wiki/BepInPlugins#Step_2.3_-_Setting_up_the_mod's_information) (starting from step 2.3).
+
+# Licensing
+The code for the example mod is not licensed and can be used freely however one pleases. No warranty or liability is garunteed.
