@@ -11,15 +11,15 @@ Create a repository on GitHub using this one as a template, or, if you don't lik
 
 Use find and replace or other similar tools to change all occurrences of `ExampleMod` to `YourModNameWithNoSpaces`.
 
-You'll need to get a copy of `Beebo.dll` from your install of Beebo, and insert it into the same folder as `YourModNameWithNoSpaces.csproj`
+You'll need to get a copy of `Beebo.dll` and `mods/coremods/MMHOOK_Beebo.dll` from your install path for Beebo, and insert them into the same folder as `YourModNameWithNoSpaces.csproj`
 
-Once that's done, open the project folder in your code editor.
+Once that's done, open the project folder in your code editor to begin.
 
 # Using the ExampleMod code
 Most of the setup strongly resembles the Rain World Modding guide to making a BepInPlugin mod, which can be found [here](https://rainworldmodding.miraheze.org/wiki/BepInPlugins#Step_2.3_-_Setting_up_the_mod's_information) (starting from step 2.3).
 
 # Testing Your Mod
-Build the `.sln` or `.csproj` file with the command `dotnet build` in your terminal. Grab the `YourModNameWithNoSpaces.dll` file from `YourModNameWithNoSpaces/bin/Debug/net8.0/`, and place it into a folder with the same name as your mod's GUID and place the folder into `<Beebo Install Path>/mods/`. In this case the resulting file structure should look like this:
+Build the `.sln` or `.csproj` file with the command `dotnet build` in your terminal. Grab the `YourModNameWithNoSpaces.dll` file from `YourModNameWithNoSpaces/bin/Debug/net8.0/`, and place it into a folder with the same name as your mod's GUID in `<Beebo Install Path>/mods/`. In this case the resulting file structure should look like this:
 
     <Beebo Install Path>/
         mods/
