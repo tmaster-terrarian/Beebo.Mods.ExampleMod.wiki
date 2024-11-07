@@ -1,3 +1,5 @@
+A standard mod is a mod that contains a root `dll` with a class that inherits from `Mod` defined in it.
+
 # Prerequisites
 - This guide assumes that you are familiar with C# code and can work in a non-visual editor comfortably. There is no fancy game engine editor interface here.
   - Knowing how to work with the Jelly engine will help but it's not essential. [TODO (2024-11-6): make a wiki for Jelly]
